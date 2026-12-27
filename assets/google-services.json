@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "997890818985",
+    "project_id": "rkf-gps",
+    "storage_bucket": "rkf-gps.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:997890818985:android:5b2fc1cca98a359bcf7ab8",
+        "android_client_info": {
+          "package_name": "org.rastreorkf2025.manager"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBqIA2LlZLytfo_0C97MnzMzhIOG99YGxo"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
